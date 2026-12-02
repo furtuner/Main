@@ -1,0 +1,5 @@
+node_modules/
+.next/
+clone/node_modules/
+clone/.next/
+*.sst
